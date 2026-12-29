@@ -33,7 +33,7 @@ My project work spans multimodal Deep Learning, NLP and Transformers, Bayesian m
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/alvarorome/cpr-technique-error-detection"><img src="https://raw.githubusercontent.com/alvarorome/cpr-technique-error-detection/main/docs/architecture-overview.svg" width="100%" alt="CPR video analysis architecture" /></a>
+<a href="https://github.com/alvarorome/cpr-technique-error-detection"><img src="https://raw.githubusercontent.com/alvarorome/cpr-technique-error-detection/main/docs/architecture-overview.png" width="100%" alt="CPR video analysis architecture" /></a>
 <h3>CPR Technique Error Detection</h3>
 <strong>Multimodal Deep Learning · Computer Vision</strong>
 <p>Video-based multi-label classification research combining RGB features, human pose and optical flow. Explores ResNet50, BiGRU, YOLOv8-Pose, SEA-RAFT and modality ablations.</p>
