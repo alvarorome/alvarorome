@@ -1,108 +1,88 @@
-# Hi, I'm Álvaro Rodríguez Mesa
+# Álvaro Rodríguez Mesa
 
-### Mathematical Engineering & Artificial Intelligence | Data Science | Machine Learning | Data Engineering
+### Mathematical Engineering & Artificial Intelligence | Machine Learning | Data Science | Data Engineering
 
- Madrid, Spain | Comillas ICAI | Boston University Exchange Student (2026–2027)
+Madrid, Spain · Comillas ICAI · Boston University Exchange (2026–2027)
+
+[**Personal Portfolio**](https://alvarorome.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/alvaro-rodriguez-mesa/) · [**Email**](mailto:alvarorome7@gmail.com)
 
 ---
 
-## About Me
+## About
 
-I'm a fourth-year student pursuing a degree in Mathematical Engineering and Artificial Intelligence at Comillas Pontifical University (ICAI), currently on an academic exchange at Boston University.
+Final-year Mathematical Engineering and Artificial Intelligence student at Comillas Pontifical University (ICAI), currently completing an academic exchange at Boston University.
 
-My background combines mathematical modelling, statistics, programming and applied artificial intelligence. I have hands-on experience through a Data Science internship at Foqum Analytics and collaborative academic projects involving Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, Generative AI and Big Data Engineering.
+I combine mathematical modelling, statistics and software engineering to develop practical AI and data-driven solutions. During my Data Science internship at **Foqum Analytics**, I contributed to Generative AI projects involving API integration, locally deployed models, OCR, audio transcription, Computer Vision and AI agent evaluation.
 
-I'm particularly interested in building data-driven solutions and applying AI technologies to real-world problems. I'm currently exploring graduate and junior opportunities in Data Science, Artificial Intelligence, Machine Learning and Data Engineering (and any related area).
+My project work spans multimodal Deep Learning, NLP and Transformers, Bayesian modelling, Computer Vision, real-time data engineering and full-stack applications.
 
-## Professional Experience
-
-**Data Science Intern – Foqum Analytics**
-
-Worked on Generative AI solutions, API integrations, locally deployed models, OCR, audio transcription, Computer Vision and AI agent evaluation.
+**Currently seeking graduate and junior opportunities** in Data Science, Artificial Intelligence, Machine Learning and Data Engineering.
 
 ## Featured Projects
 
-### 1. Multimodal Disaster Alert Pipeline
-**NLP | Deep Learning | Computer Vision**
+### 1. CPR Technique Error Detection
+**Multimodal Deep Learning · Computer Vision · Boston University**
 
-A multimodal pipeline for generating disaster-related alerts from social media posts and images.
+Video-based multi-label classification of CPR technique errors. Explores complementary RGB, human-pose and optical-flow representations using ResNet50, BiGRU, YOLOv8-Pose and SEA-RAFT, with ablation experiments and grouped validation.
 
-- BLIP-based image captioning.
-- Custom Named Entity Recognition using Character CNN and BiLSTM.
-- DistilBERT-based damage severity classification.
-- Automated alert generation and model evaluation.
+[View Repository](https://github.com/alvarorome/cpr-technique-error-detection)
+
+### 2. Multimodal Disaster Alert Pipeline
+**NLP · Deep Learning · Multimodal AI**
+
+A pipeline combining social-media text and images to generate structured disaster alerts. Integrates BLIP image captioning, custom Character CNN/BiLSTM named entity recognition and DistilBERT-based damage severity classification.
 
 [View Repository](https://github.com/alvarorome/multimodal-disaster-alert-pipeline)
 
-### 2. Crypto Market Data Pipeline
-**Data Engineering | Big Data | Cloud Computing**
+### 3. Crypto Market Data Pipeline
+**Data Engineering · AWS · Streaming Analytics**
 
-Batch and real-time cryptocurrency market data processing pipeline.
+End-to-end batch and real-time BNB market data processing. Implements a Bronze/Silver/Gold data lake using S3, Glue and PySpark, together with Binance WebSocket ingestion, Kafka, Spark Structured Streaming, VWAP computation and real-time monitoring.
 
-- AWS S3, Glue and PySpark.
-- Apache Kafka and Spark Structured Streaming.
-- Medallion Architecture and technical indicators.
-- VWAP computation and real-time monitoring with Grafana and Amazon Timestream.
+[View Repository](https://github.com/alvarorome/crypto-market-data-pipeline)
 
-[View Repository](https://github.com/alvarorome/crypto-market-data-pipeline.git)
+### 4. Local LLM Chat Application
+**Generative AI · Full-Stack Development**
 
+Conversational application using locally served LLM inference through Ollama. Built with Next.js, React, Django REST Framework, JWT authentication and Docker Compose.
 
-### 3. Local LLM Chatbot
-**Generative AI | Full-Stack Development**
+[View Repository](https://github.com/alvarorome/das-local-llm-chatbot)
 
-Development of a full-stack conversational application integrating locally deployed Large Language Models through Ollama.
+### 5. Community Association Management Platform
+**Full-Stack Development · Social Impact**
 
-- Next.js and React frontend.
-- Django REST Framework backend.
-- Local LLM inference and JWT authentication.
-- User and conversation management.
+Collaboratively developed platform currently used by a neighbourhood association in Tres Cantos, Spain. Supports member administration, room reservations, library services, community proposals and purchase requests.
 
-[View Repository](https://github.com/alvarorome/das-local-llm-chatbot.git)
+[View Repository](https://github.com/alvarorome/community-association-management-platform) · [Live Application](https://proyecto-aps-ten.vercel.app/)
 
+### 6. Airdraw — Real-Time Hand Tracking
+**Computer Vision · OpenCV**
 
-### 4. Community Association Management Platform
-**Full-Stack Development | Social Impact**
+Interactive air-drawing system combining camera calibration, visual gesture authentication, real-time hand tracking and Kalman filtering for trajectory smoothing.
 
-Collaborative development of a full-stack web application currently used by a neighborhood association in Tres Cantos, Spain.
-
-- User authentication and management.
-- Room reservation calendar.
-- Community library and catalog.
-- Proposal submission for the association board and local council.
-
-[View Repository](https://github.com/alvarorome/community-association-management-platform.git)
-
+[View Repository](https://github.com/alvarorome/Airdraw)
 
 ## Technical Skills
 
-**Programming & Data:** Python, SQL, C#, R, MATLAB, Bash, Pandas, NumPy.
-
-**Machine Learning & AI:** PyTorch, Scikit-learn, Supervised and Unsupervised Learning, Deep Learning, Bayesian Inference, Neural Networks, Transformers, LLMs.
-
-**NLP & Computer Vision:** Hugging Face, DistilBERT, BLIP, OpenCV, OCR, RNN, BiLSTM, BiGRU, YOLOv8n-pose, SEA-RAFT.
-
-**Data Engineering & Cloud:** Apache Spark, PySpark, Kafka, Spark Structured Streaming, AWS EC2, AWS Glue, Amazon S3, Amazon Timestream.
-
-**Data Visualization & BI:** Power BI, Tableau, AWS QuickSight, Dash, Plotly, Matplotlib, Seaborn.
-
-**Databases:** MySQL, MongoDB, Neo4j, Redis.
+- **Programming:** Python, SQL, C#, R, MATLAB, Bash.
+- **Machine Learning:** PyTorch, Scikit-learn, classification, regression, Bayesian inference, model evaluation and hyperparameter tuning.
+- **Deep Learning & NLP:** RNN, BiLSTM, BiGRU, Hugging Face Transformers, DistilBERT, BLIP, NER and Generative AI.
+- **Computer Vision:** OpenCV, ResNet50, YOLOv8-Pose, SEA-RAFT and OCR.
+- **Data Engineering & Cloud:** Apache Spark, PySpark, Kafka, Structured Streaming, AWS EC2, Glue, S3 and Timestream.
+- **Software & Visualisation:** Next.js, React, Django REST Framework, REST APIs, JWT, Power BI, Tableau, QuickSight and Grafana.
 
 ## Education
 
 **Comillas Pontifical University (ICAI)**  
-B.Sc. in Mathematical Engineering and Artificial Intelligence | 2023–2027
+B.Sc. in Mathematical Engineering and Artificial Intelligence · 2023–2027
 
 **Boston University**  
-Academic Exchange Program | 2026–2027
+Academic Exchange Programme · 2026–2027
 
 ## Languages
 
-- Spanish: Native
-- English: C1
-- French: B2
+Spanish (Native) · English (C1 — Cambridge C1 Advanced; TOEFL iBT 103/120) · French (B2)
 
-## Connect With Me
+---
 
-- LinkedIn: [linkedin.com/in/alvaro-rodriguez-mesa](https://www.linkedin.com/in/alvaro-rodriguez-mesa/)
-- GitHub: [github.com/alvarorome](https://github.com/alvarorome)
-- Email: alvarorome7@gmail.com
+[Portfolio](https://alvarorome.github.io/) · [LinkedIn](https://www.linkedin.com/in/alvaro-rodriguez-mesa/) · [Email](mailto:alvarorome7@gmail.com)
